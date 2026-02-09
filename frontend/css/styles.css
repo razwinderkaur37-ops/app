@@ -1105,6 +1105,18 @@ section {
         width: 45px;
         height: 45px;
     }
+    
+    /* Fix inline two-column grids on mobile */
+    div[style*="grid-template-columns: 1fr 1fr"],
+    div[style*="grid-template-columns:1fr 1fr"] {
+        display: block !important;
+        grid-template-columns: 1fr !important;
+    }
+    
+    div[style*="grid-template-columns: 1fr 1fr"] > div,
+    div[style*="grid-template-columns:1fr 1fr"] > div {
+        margin-bottom: 2rem;
+    }
 }
 
 @media (max-width: 480px) {
