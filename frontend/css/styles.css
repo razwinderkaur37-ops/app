@@ -1136,4 +1136,28 @@ section {
     .card-grid {
         grid-template-columns: 1fr;
     }
+    
+    /* Ensure all content fits on mobile */
+    * {
+        max-width: 100%;
+    }
+    
+    /* Fix table overflow on mobile */
+    table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+    
+    /* Ensure buttons don't overflow */
+    .btn {
+        font-size: 0.875rem;
+        padding: 0.75rem 1.25rem;
+        white-space: nowrap;
+    }
+    
+    .hero-actions {
+        gap: var(--spacing-sm);
+    }
 }
